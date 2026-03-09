@@ -15,3 +15,6 @@
 | numero_proprietari    | INT           |                      |             |
 | prezzo                | DECIMAL(10,2) | NOT NULL             |             |
 | disponibile           | BOOLEAN       | NOT NULL             |             |
+| targa                 | VARCHAR(15)   | UNIQUE               |             |
+| data_arrivo           | DATE          |                      |             |
+| note                  | TEXT          |                      |             |
