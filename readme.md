@@ -10,3 +10,6 @@
 | anno_immatricolazione | YEAR         | NOT NULL             |             |
 | chilometri            | INT          | NOT NULL             |             |
 | carburante            | VARCHAR(20)  | NOT NULL             |             |
+| cambio                | VARCHAR(20)  |                      |             |
+| cilindrata            | INT          |                      |             |
+| potenza_cv            | INT          |                      |             |
